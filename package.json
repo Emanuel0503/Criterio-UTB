@@ -1,0 +1,9 @@
+{
+  "name": "scholarai-prototype",
+  "version": "1.0.0",
+  "description": "Academic assistant prototype powered by Scopus and OpenAI",
+  "type": "module",
+  "scripts": {"start": "node src/server.js", "dev": "node --watch src/server.js"},
+  "dependencies": {"dotenv": "^16.4.7", "docx": "^9.2.0", "express": "^4.21.2", "openai": "^4.77.0"},
+  "engines": {"node": ">=18.18.0"}
+}

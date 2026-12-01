@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ScholarAI | Asistente académico</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">✦</div><div><strong>ScholarAI</strong><small>Asistente académico</small></div></div>
+      <button class="new-chat" id="newChat">＋ Nueva pregunta</button>
+      <div class="side-label">TU ESPACIO</div>
+      <div class="side-item active">▣ <span>Investigación científica</span></div>
+      <div class="side-item">◷ <span>Historial (sesión)</span></div>
+      <div class="sidebar-note"><strong>Aprende investigando</strong><p>Explora evidencia, compara perspectivas y construye tu propio conocimiento.</p></div>
+      <div class="sidebar-bottom"><span class="dot"></span><span id="statusText">Comprobando conexión…</span></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><span class="crumb">Inicio <span>/</span> Asistente</span><a href="https://www.scopus.com/sources.uri?zone=TopNavBar&origin=" target="_blank" rel="noopener">Scopus Sources ↗</a></header>
+      <section class="welcome" id="welcome">
+        <div class="eyebrow">INVESTIGACIÓN · COMPRENSIÓN · DESCUBRIMIENTO</div>
+        <h1>¿Qué quieres <span>investigar</span> hoy?</h1>
+        <p>Haz una pregunta académica. Te ayudaremos a explorarla con literatura científica y referencias para que puedas profundizar.</p>
+        <div class="suggestions">
+          <button class="suggestion" data-question="¿Cómo influye la inteligencia artificial en el aprendizaje universitario?">✧ IA en el aprendizaje universitario</button>
+          <button class="suggestion" data-question="¿Qué estrategias mejoran la motivación de los estudiantes?">↗ Motivación estudiantil</button>
+          <button class="suggestion" data-question="¿Cuáles son los beneficios y riesgos de la gamificación en la educación?">◇ Gamificación educativa</button>
+        </div>
+      </section>
+      <section class="conversation" id="conversation" hidden></section>
+      <div class="composer-wrap">
+        <form id="questionForm" class="composer">
+          <textarea id="question" rows="2" maxlength="1200" placeholder="Escribe tu pregunta académica…" required></textarea>
+          <div class="composer-footer"><span>ScholarAI promueve el pensamiento crítico · Máx. 1200 caracteres</span><button id="sendBtn" type="submit" aria-label="Enviar pregunta">↑</button></div>
+        </form>
+        <p class="disclaimer">Verifica siempre las fuentes originales. Las respuestas de IA pueden contener errores.</p>
+      </div>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
